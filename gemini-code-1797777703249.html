@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Riah Fathatun Nisa ❤️</title>
+  <style>
+    :root {
+      --bg1: #fff0f5;
+      --bg2: #ffe3ec;
+      --accent: #e11d48;
+      --accent-soft: #fda4af;
+      --text: #3f1d2b;
+      --card: rgba(255, 255, 255, 0.9);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(160deg, var(--bg1), var(--bg2));
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      overflow-x: hidden;
+    }
+
+    .hearts {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: -40px;
+      opacity: 0.45;
+      animation: floatUp linear infinite;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(0.8); opacity: 0; }
+      15% { opacity: 0.5; }
+      100% { transform: translateY(-110vh) scale(1.25); opacity: 0; }
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 440px;
+      background: var(--card);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(225, 29, 72, 0.14);
+      border-radius: 24px;
+      padding: 26px 22px;
+      box-shadow: 0 18px 45px rgba(225, 29, 72, 0.14);
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #ffe4e6;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 24px;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #6b3b4d;
+      margin-bottom: 18px;
+    }
+
+    .photo-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #fff5f7;
+      border: 1.5px dashed var(--accent-soft);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo-caption {
+      font-size: 13px;
+      color: #7c4a5d;
+      margin-bottom: 18px;
+    }
+
+    .counter {
+      background: #fff5f7;
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 18px;
+      border: 1px dashed var(--accent-soft);
+    }
+
+    .counter-num {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .counter-label {
+      font-size: 13px;
+      color: #7c4a5d;
+    }
+
+    .reasons {
+      text-align: left;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    }
+
+    .reasons h2 {
+      font-size: 14px;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .reasons ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 14px;
+    }
+
+    .btn {
+      width: 100%;
+      border: none;
+      border-radius: 14px;
+      padding: 14px 18px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 10px 22px rgba(225, 29, 72, 0.28);
+      transition: transform 0.15s ease;
+    }
+
+    .btn:active { transform: scale(0.97); }
+
+    .secret {
+      display: none;
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 16px;
+      background: #fff1f2;
+      color: #881337;
+      font-size: 14px;
+      line-height: 1.65;
+      animation: pop 0.3s ease;
+    }
+
+    @keyframes pop {
+      from { transform: scale(0.95); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hearts" id="hearts"></div>
+
+  <main class="card">
+    <div class="badge">UNTUK RIAH • 26 TAHUN</div>
+    <h1 id="headingName">Hai Riah Fathatun Nisa ❤️</h1>
+    <p class="subtitle">
+      Di usia 26 ini, aku cuma mau ngingetin satu hal: aku sayang banget sama kamu, dan bersyukur bisa jalan bareng kamu.
+    </p>
+
+    <div class="photo-box">
+      <img id="couplePhoto" src="foto-kita.jpg" alt="Foto Riah Fathatun Nisa" onerror="this.style.display='none'; document.getElementById('fallbackMsg').style.display='block';" />
+      <span id="fallbackMsg" style="display:none; font-size:13px; color:#9f1239; padding:16px;">
+        Taruh file <strong>foto-kita.jpg</strong> di folder yang sama dengan <code>index.html</code>
+      </span>
+    </div>
+    <p class="photo-caption" id="photoCaption">Momen favoritku bareng kamu ✨</p>
+
+    <div class="counter">
+      <div class="counter-num" id="daysCount">0 hari</div>
+      <div class="counter-label" id="dateLabel">bersama sejak 23 Oktober 2026</div>
+    </div>
+
+    <section class="reasons">
+      <h2>Hal kecil yang bikin aku makin sayang:</h2>
+      <ul>
+        <li>• Dewasanya kamu menghadapi hari-hari yang nggak selalu mudah.</li>
+        <li>• Sabarnya kamu dengerin cerita random aku.</li>
+        <li>• Senyum kamu yang selalu bikin aku merasa tenang.</li>
+      </ul>
+    </section>
+
+    <button class="btn" id="revealBtn">Klik buat buka pesan rahasia 💌</button>
+
+    <div class="secret" id="secretBox">
+      Riah, makasih ya sudah selalu jadi rumah buat aku sejak 23 Oktober 2026. Semoga di usia 26 ini semua lelahmu terbayar dan makin banyak hal baik datang ke kamu. I love you! 💕
+    </div>
+  </main>
+
+  <script>
+    const CONFIG = {
+      namaPacar: "Riah Fathatun Nisa",
+      umurPacar: 26,
+      tanggalJadian: "2026-10-23",
+      captionFoto: "Momen favoritku bareng kamu ✨"
+    };
+
+    const startDate = new Date(`${CONFIG.tanggalJadian}T00:00:00`);
+    const now = new Date();
+    const diffDays = Math.max(0, Math.floor((now - startDate) / (1000 * 60 * 60 * 24)));
+
+    document.getElementById("daysCount").textContent = `${diffDays} hari`;
+    document.getElementById("dateLabel").textContent = `bersama sejak ${startDate.toLocaleDateString("id-ID", {
+      day: "numeric",
+      month: "long",
+      year: "numeric"
+    })}`;
+
+    document.getElementById("revealBtn").addEventListener("click", () => {
+      document.getElementById("secretBox").style.display = "block";
+      document.getElementById("revealBtn").textContent = "Pesan sudah terbuka ❤️";
+    });
+
+    const heartsContainer = document.getElementById("hearts");
+    const emojis = ["❤️", "💖", "💕", "💗"];
+    for (let i = 0; i < 18; i++) {
+      const el = document.createElement("span");
+      el.className = "heart";
+      el.textContent = emojis[i % emojis.length];
+      el.style.left = `${Math.random() * 100}%`;
+      el.style.animationDuration = `${6 + Math.random() * 6}s`;
+      el.style.animationDelay = `${Math.random() * 5}s`;
+      el.style.fontSize = `${16 + Math.random() * 16}px`;
+      heartsContainer.appendChild(el);
+    }
+  </script>
+</body>
+</html>
